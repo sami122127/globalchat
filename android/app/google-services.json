@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "370279501987",
+    "project_id": "mygrobalchatbot",
+    "storage_bucket": "mygrobalchatbot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370279501987:android:64f41b4fa21a856787af16",
+        "android_client_info": {
+          "package_name": "com.example.globalchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVUz2QsXXGjJpvZcZZwol0JlLKJrT9Vfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
